@@ -1,4 +1,4 @@
-# Habits Bot 🔥
+# Habits Bot
 
 Telegram bot for tracking daily habits and streaks.
 
